@@ -11,7 +11,7 @@
 <a href="https://discord.gg/masumraihan"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
 <a href="https://www.facebook.com/mdmasum.raihan.378/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
 <!-- Replace the URL below with your portfolio link -->
-<a href="https://mdmasumraiha.com"><img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://mdmasumraihan.com"><img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 
 <img src="https://komarev.com/ghpvc/?username=Masumraihan&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 
